@@ -10,6 +10,7 @@ I have solved **300+ Data Structures and Algorithms problems** and completed the
 
 | Project | What it demonstrates |
 | --- | --- |
+| [Pulse — Network Reliability Control Room](https://github.com/nishantdubey-tech/pulse-reliability-control-room) | Interactive GitHub Pages demo of service health, p95 latency, SLO budgets, event ingestion, idempotency, and incident simulation. Includes a system design note with production trade-offs. [Live demo](https://nishantdubey-tech.github.io/pulse-reliability-control-room/) |
 | [Forma — AI Interview Accelerator](https://github.com/nishantdubey-tech/interview-accelerator) | FastAPI interview-practice app with structured fit scoring, adaptive interview turns, voice support, and an answer-grounded preparation report. Its readiness score is a coaching estimate. [Live demo](https://interview-accelerator-44ui.onrender.com) |
 | [CreatorReach](https://github.com/nishantdubey-tech/creatorreach-micro-influencer-outreach) | Python and Streamlit workflow for YouTube creator discovery, transparent filters, and simulated outreach. [Live demo](https://creatorreach-nishant.streamlit.app/) |
 | [Healytics](https://github.com/nishantdubey-tech/Healytics) | Academic heart-risk prediction demo using FastAPI, React, and scikit-learn. The resume reports 95%+ accuracy on its project dataset and SHAP-based explanations; this is not clinical evidence or a diagnostic tool. Never enter real patient data. [Live demo](https://healytics-eight.vercel.app) |
